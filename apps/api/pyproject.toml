@@ -24,7 +24,7 @@ sentry-sdk = {extras = ["fastapi", "celery", "sqlalchemy", "httpx"], version = "
 structlog = "^24.1.0"
 python-jose = {extras = ["cryptography"], version = "^3.3.0"}
 passlib = {extras = ["bcrypt"], version = "^1.7.4"}
-supabase = "^2.3.0"
+supabase = "^2.28.3"
 
 [tool.poetry.group.dev.dependencies]
 pytest = "^8.0.0"
